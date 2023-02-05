@@ -10,7 +10,7 @@ import { Api } from '@traskin/twitch-tools-js'
 
 The `Api` object has the following methods:
 
-### `constructor(clientId, token, dev = false)`
+### `constructor(clientId, token)`
 
 This method returns a new instance of the `Api` object.
 
