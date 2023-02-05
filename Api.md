@@ -6,32 +6,50 @@ To start using the API, you'll need to import the `Api` object into your project
 import { Api } from '@traskin/twitch-tools-js'
 ```
 
-## API Methods
+## `Api` Methods
 
-The `Api` object has two main methods:
+The `Api` object has the following methods:
 
-* `constructor(clientId, token, dev = false)`
-* `async call(endpoint, method = 'GET', body = null)`
-* `generateAuthUrl(scopes)`
+### `constructor(clientId, token, dev = false)`
 
-### The `constructor` Method
+This method returns a new instance of the `Api` object.
 
-The `constructor` method is used to create a new instance of the `Api` object. It requires three parameters:
+Parameters
+* `clientId`: The application's client ID (to be created)
+* `token`: The user's authentication token
+* `dev`: The working environment (default is `false`)
 
-* `clientId`: This is the application ID, which you'll need to create.
-* `token`: This is the user's authentication token.
-* `dev`: This is the working environment.
+### `async call(endpoint, method = 'GET', body = null)`
 
-### The `call` Method
+This method makes an API call to the specified endpoint using the provided method and body. It returns the parsed response or throws an error if there was a problem.
 
-The `call` method is used to make API calls. It has three parameters:
+Parameters
+* `endpoint`: The endpoint to query
+* `method`: The method for the endpoint (default is `'GET'`)
+* `body`: The content to provide for the endpoint (default is `null`)
 
-* `endpoint`: This is the endpoint you want to query.
-* `method`: This is the method for the endpoint. Default is 'GET'.
-* `body`: This is the content you want to provide for the endpoint.
+### `generateAuthUrl(scopes)`
 
-### The `generateAuthUrl` Method
+This method returns a URL for the user to accept the authentication (to retrieve the token).
 
-The `generateAuthUrl` method is used to get the link for the user to accept authentication. It requires one parameter:
+Parameters
+* `scopes`: An array of scopes required for the application
 
-* `scopes`: This is an array with values for the scopes necessary for the application.
+## Usage
+
+A simple example of how you can use the API to make a GET request to the `/users` endpoint:
+
+```js
+const api = new Api(clientId, token)
+
+const response = await api.call('/users')
+console.log(response)
+```
+
+An example of how to generate the authentication URL:
+
+```js
+const scopes = ['chat:read', 'channel:read:subscriptions']
+const authUrl = api.generateAuthUrl(scopes)
+console.log(authUrl)
+```
