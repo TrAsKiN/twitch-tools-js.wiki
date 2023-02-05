@@ -85,41 +85,5 @@ eventSub.addEventListener('follow', ({ detail }) => {
   console.log(`${detail.user_name} just followed!`)
 })
 
-eventSub.addEventListener('sub', ({ detail }) => {
-  console.log(detail)
-})
-
-eventSub.addEventListener('subgift', ({ detail }) => {
-  console.log(detail)
-})
-
-eventSub.addEventListener('resub', ({ detail }) => {
-  console.log(detail)
-})
-
-eventSub.addEventListener('cheer', ({ detail }) => {
-  console.log(detail)
-})
-
-eventSub.addEventListener('raid', ({ detail }) => {
-  console.log(detail)
-})
-
-eventSub.addEventListener('channelpoints', ({ detail }) => {
-  console.log(detail)
-})
-
-eventSub.addEventListener('goal.start', ({ detail }) => {
-  console.log(detail)
-})
-
-eventSub.addEventListener('goal.update', ({ detail }) => {
-  console.log(detail)
-})
-
-eventSub.addEventListener('goal.end', ({ detail }) => {
-  console.log(detail)
-})
-
 eventSub.connect()
 ```
