@@ -4,6 +4,6 @@ This project is a JavaScript tool designed to handle Twitch and chat events, as 
 
 ## Features
 
-* [Twitch events](../EventSub) (EventSub via WebSocket)
-* [Chat events](../Chat) (IRC via WebSocket)
-* [Twitch API](../Api) calls
+* [Twitch events](./EventSub) (EventSub via WebSocket)
+* [Chat events](./Chat) (IRC via WebSocket)
+* [Twitch API](./Api) calls
