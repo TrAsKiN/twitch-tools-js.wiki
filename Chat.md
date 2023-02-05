@@ -63,15 +63,15 @@ An example that listens to events:
 ```javascript
 const chat = new Chat(token, nickname)
 
-chat.on('message', ({ username, content }) => {
+chat.addEventListener('message', ({ username, content }) => {
   console.log(`${username}: ${content}`)
 })
 
-chat.on('join', ({ username }) => {
+chat.addEventListener('join', ({ username }) => {
   console.log(`${username} has joined the channel.`)
 })
 
-chat.on('left', ({ username }) => {
+chat.addEventListener('left', ({ username }) => {
   console.log(`${username} has left the channel.`)
 })
 
