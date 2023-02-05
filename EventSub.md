@@ -24,7 +24,6 @@ This method returns a new instance of the `EventSub` object.
 Parameters
 * `clientId`: The application's client ID (to be created)
 * `token`: The user's authentication token
-* `dev`: The working environment (default is `false`)
 
 ### `connect()`
 
