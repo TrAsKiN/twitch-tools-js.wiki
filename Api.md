@@ -1,4 +1,4 @@
-# Importing the `Api` Object
+## Importing the `Api` Object
 
 To start using the API, you'll need to import the `Api` object into your project:
 
@@ -6,7 +6,7 @@ To start using the API, you'll need to import the `Api` object into your project
 import { Api } from '@traskin/twitch-tools-js'
 ```
 
-# API Methods
+## API Methods
 
 The `Api` object has two main methods:
 
@@ -14,7 +14,7 @@ The `Api` object has two main methods:
 * `async call(endpoint, method = 'GET', body = null)`
 * `generateAuthUrl(scopes)`
 
-## The `constructor` Method
+### The `constructor` Method
 
 The `constructor` method is used to create a new instance of the `Api` object. It requires three parameters:
 
@@ -22,7 +22,7 @@ The `constructor` method is used to create a new instance of the `Api` object. I
 * `token`: This is the user's authentication token.
 * `dev`: This is the working environment.
 
-## The `call` Method
+### The `call` Method
 
 The `call` method is used to make API calls. It has three parameters:
 
@@ -30,7 +30,7 @@ The `call` method is used to make API calls. It has three parameters:
 * `method`: This is the method for the endpoint. Default is 'GET'.
 * `body`: This is the content you want to provide for the endpoint.
 
-## The `generateAuthUrl` Method
+### The `generateAuthUrl` Method
 
 The `generateAuthUrl` method is used to get the link for the user to accept authentication. It requires one parameter:
 
