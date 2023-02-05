@@ -9,8 +9,8 @@ import { Chat } from '@traskin/twitch-tools-js'
 ## `Chat` Methods
 
 Requires scopes:
-* 'chat:edit'
-* 'chat:read'
+* `'chat:edit'`
+* `'chat:read'`
 
 The `Chat` object has the following methods:
 
