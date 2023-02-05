@@ -38,7 +38,7 @@ Triggered when a message is sent in the chat.
 Properties
 * `username`: The name of the user who sent the message.
 * `content`: The message.
-* `rawDate`: The raw parsed data.
+* `rawData`: The raw parsed data.
 
 ### `'join'`
 
@@ -46,7 +46,7 @@ Triggered when a user joins the channel.
 
 Properties
 * `username`: The name of the user who joined.
-* `rawDate`: The raw parsed data.
+* `rawData`: The raw parsed data.
 
 ### `'left'`
 
@@ -54,7 +54,7 @@ Triggered when a user leaves the channel.
 
 Properties
 * `username`: The name of the user who left.
-* `rawDate`: The raw parsed data.
+* `rawData`: The raw parsed data.
 
 ## Usage
 
