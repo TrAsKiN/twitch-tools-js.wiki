@@ -31,8 +31,6 @@ Parameters
 
 ## Events
 
-The `Chat` object also triggers the following events:
-
 ### `'message'`
 
 Triggered when a message is sent in the chat.
