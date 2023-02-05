@@ -9,10 +9,11 @@ import { EventSub } from '@traskin/twitch-tools-js'
 ## `EventSub` Methods
 
 Requires scopes:
-* 'bits:read'
-* 'channel:read:goals'
-* 'channel:read:redemptions'
-* 'channel:read:subscriptions'
+* `'moderator:read:followers'`
+* `'bits:read'`
+* `'channel:read:goals'`
+* `'channel:read:redemptions'`
+* `'channel:read:subscriptions'`
 
 The `EventSub` object has the following methods:
 
