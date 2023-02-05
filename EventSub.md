@@ -30,14 +30,6 @@ Parameters
 
 This method connects the WebSocket and listens to the events related to the user and triggers events on the instance.
 
-### `disconnect()`
-
-This method disconnects the WebSocket.
-
-### `reconnect()`
-
-This method forces the disconnection and attempts to reconnect the WebSocket.
-
 ## Events
 
 Each triggered event has a unique `detail` property containing the details specific to the event.
