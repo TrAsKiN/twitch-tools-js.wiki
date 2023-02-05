@@ -1,1 +1,9 @@
 # Twitch Tools JS
+
+This project is a JavaScript tool designed to handle Twitch and chat events, as well as Twitch API calls. The tools are designed to be used directly in the browser via WebSocket connections.
+
+## Features
+
+* Twitch events (EventSub via WebSocket)
+* Chat events (IRC via WebSocket)
+* Twitch API calls
