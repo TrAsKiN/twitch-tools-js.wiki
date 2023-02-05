@@ -1,1 +1,1 @@
-Welcome to the twitch-tools-js wiki!
+# Twitch Tools JS
