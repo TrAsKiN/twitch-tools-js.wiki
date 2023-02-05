@@ -89,43 +89,43 @@ An example that listens to events:
 ```javascript
 const eventSub = new EventSub(clientId, token)
 
-eventSub.on('follow', ({ detail }) => {
+eventSub.addEventListener('follow', ({ detail }) => {
   console.log(`${detail.user_name} just followed!`)
 })
 
-eventSub.on('sub', ({ detail }) => {
+eventSub.addEventListener('sub', ({ detail }) => {
   console.log(detail)
 })
 
-eventSub.on('subgift', ({ detail }) => {
+eventSub.addEventListener('subgift', ({ detail }) => {
   console.log(detail)
 })
 
-eventSub.on('resub', ({ detail }) => {
+eventSub.addEventListener('resub', ({ detail }) => {
   console.log(detail)
 })
 
-eventSub.on('cheer', ({ detail }) => {
+eventSub.addEventListener('cheer', ({ detail }) => {
   console.log(detail)
 })
 
-eventSub.on('raid', ({ detail }) => {
+eventSub.addEventListener('raid', ({ detail }) => {
   console.log(detail)
 })
 
-eventSub.on('channelpoints', ({ detail }) => {
+eventSub.addEventListener('channelpoints', ({ detail }) => {
   console.log(detail)
 })
 
-eventSub.on('goal.start', ({ detail }) => {
+eventSub.addEventListener('goal.start', ({ detail }) => {
   console.log(detail)
 })
 
-eventSub.on('goal.update', ({ detail }) => {
+eventSub.addEventListener('goal.update', ({ detail }) => {
   console.log(detail)
 })
 
-eventSub.on('goal.end', ({ detail }) => {
+eventSub.addEventListener('goal.end', ({ detail }) => {
   console.log(detail)
 })
 
