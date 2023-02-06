@@ -15,7 +15,7 @@ The `Api` object has the following methods:
 This method returns a new instance of the `Api` object.
 
 Parameters
-* `clientId`: The application's client ID (to be created)
+* `clientId`: The application's client ID
 * `token`: The user's authentication token
 
 ### `async call(endpoint, method = 'GET', body = null)`
@@ -27,11 +27,12 @@ Parameters
 * `method`: The method for the endpoint (default is `'GET'`)
 * `body`: The content to provide for the endpoint (default is `null`)
 
-### `generateAuthUrl(scopes)`
+### `static generateAuthUrl(clientId, scopes)`
 
 This method returns a URL for the user to accept the authentication (to retrieve the token).
 
 Parameters
+* `clientId`: The application's client ID
 * `scopes`: An array of scopes required for the application
 
 ## Usage
@@ -49,6 +50,6 @@ An example of how to generate the authentication URL:
 
 ```js
 const scopes = ['chat:read', 'channel:read:subscriptions']
-const authUrl = api.generateAuthUrl(scopes)
+const authUrl = Api.generateAuthUrl(clientId, scopes)
 console.log(authUrl)
 ```
