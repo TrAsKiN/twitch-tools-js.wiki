@@ -14,22 +14,37 @@ Requires scopes:
 
 The `Chat` object has the following methods:
 
-### `constructor(token, nickname)`
+### `constructor(clientId, token)`
 
 This method returns a new instance of the `Chat` object.
 
 Parameters
-* `token`: The authentication token of the user
-* `nickname`: The user's nickname in the chat (must match the token)
+* `clientId`: The application's client ID
+* `token`: The user's authentication token
 
-### `connect(channel)`
+### `static getScopes()`
+
+This method returns an array of the required scopes.
+
+### `connect()`
 
 This method connects the user to the channel and triggers events on the instance.
 
-Parameters
-* `channel`: The channel to join upon connection
-
 ## Events
+
+### `'welcome'`
+
+Triggered when the channel has been joined.
+
+Properties
+* `rawData`: The raw parsed data.
+
+### `'ping'`
+
+Triggered when a ping is sent by the server (the pong message is already handled, you don't have to worry about it).
+
+Properties
+* `rawData`: The raw parsed data.
 
 ### `'message'`
 
@@ -56,12 +71,19 @@ Properties
 * `username`: The name of the user who left.
 * `rawData`: The raw parsed data.
 
+### `'command'`
+
+Triggered when a received order is not handled.
+
+Properties
+* `rawData`: The raw parsed data.
+
 ## Usage
 
 An example that listens to events:
 
 ```javascript
-const chat = new Chat(token, nickname)
+const chat = new Chat(clientId, token)
 
 chat.addEventListener('message', ({ username, content }) => {
   console.log(`${username}: ${content}`)
@@ -75,5 +97,5 @@ chat.addEventListener('left', ({ username }) => {
   console.log(`${username} has left the channel.`)
 })
 
-chat.connect(channel)
+chat.connect()
 ```
