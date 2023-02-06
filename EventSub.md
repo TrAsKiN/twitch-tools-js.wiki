@@ -25,6 +25,10 @@ Parameters
 * `clientId`: The application's client ID (to be created)
 * `token`: The user's authentication token
 
+### `static getScopes()`
+
+This method returns an array of the required scopes.
+
 ### `connect()`
 
 This method connects the WebSocket and listens to the events related to the user and triggers events on the instance.
@@ -72,6 +76,13 @@ Triggered when a goal has just been updated on the channel.
 ### `'goal.end'`
 
 Triggered when a goal has just ended on the channel.
+
+### `'message'`
+
+Triggered when a received message has not been handled.
+
+Properties
+* `detail`: The raw parsed data.
 
 ## Usage
 
