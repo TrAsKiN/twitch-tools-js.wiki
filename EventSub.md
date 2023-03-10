@@ -35,7 +35,7 @@ This method connects the WebSocket and listens to the events related to the user
 
 ## Events
 
-Each triggered event has a unique `detail` property containing the details specific to the event.
+Each triggered event has a unique `detail` property containing the details specific to the event. See the [official documentation](https://dev.twitch.tv/docs/eventsub/eventsub-reference/#events) for more details on the content of the events.
 
 ### `'follow'`
 
